@@ -1,30 +1,30 @@
 // Clase Base
 class Vehicle {
-    constructor(nombre) {
-        this.nombre = nombre;
+    constructor(name) {
+        this.name = name;
     }
 
     // Método move
     move() {
-        console.log(`${this.nombre} se está moviendo`);
+        console.log(`${this.name} se está moviendo`);
     }
 }
 
 // Clase Hija con Herencia
 class Car extends Vehicle {
-    constructor(nombre, model) {
-        super(nombre);
+    constructor(name, model) {
+        super(name);
         this.model = model;
     }
 
     // Sobrescritura de método move
     move() {
-        console.log(`${this.nombre} is Rolling out!`);
+        console.log(`${this.name} is Rolling out!`);
     }
 
     // Método info
     info() {
-        console.log(`Nombre: ${this.nombre}, Modelo: ${this.model}`);
+        console.log(`Name: ${this.name}, Model: ${this.model}`);
     }
 }
 

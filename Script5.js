@@ -4,7 +4,7 @@ const id = Symbol("id");
 // Crear objeto empleado que contiene clave Symbol
 const empleado = {
     nombre: "Antonio",
-    [id]: 101
+    [id]: 11
 };
 
 // Intento de acceso mediante bucle for...in (muestra "nombre")

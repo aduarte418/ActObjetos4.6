@@ -39,7 +39,3 @@ try {
 } catch (error) {
     console.log("Acceso directo bloqueado con éxito:", error.message);
 }
-
-
-
-
